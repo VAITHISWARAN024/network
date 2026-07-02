@@ -1,0 +1,15 @@
+pwd
+ls
+cd
+mkdir
+touch
+cp
+mv
+rm
+cat
+find
+grep
+chmod
+ps
+top
+ping
